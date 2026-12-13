@@ -2,28 +2,48 @@
 
 # PanelMaker
 
-Editor LED panelů pro **Simt Simulator MHD** – texty, čísla linek, symboly a export do PNG pro přední, boční i zadní panely.
+Editor LED panelů pro **Simt Simulator MHD**. Napíšeš číslo linky a cíl, vybereš symbol a panel uložíš rovnou pro BUSE editor.
 
 <br clear="left">
 
-## Stažení
+**[⬇ Stáhnout PanelMaker-Setup.exe](https://github.com/Dinobusss/PanelMaker-releases/releases/latest/download/PanelMaker-Setup.exe)** (Windows 10/11, 64 bit, zdarma)
 
-**[⬇ Stáhnout PanelMaker-Setup.exe](https://github.com/Dinobusss/PanelMaker-releases/releases/latest/download/PanelMaker-Setup.exe)** (Windows 10/11, 64 bit)
+![PanelMaker](aplikace.png)
 
-Přehled všech verzí a novinek: [Releases](https://github.com/Dinobusss/PanelMaker-releases/releases)
+## Co umí
+
+- Přední, oba boční i zadní panel. Všechny čtyři vyplníš najednou, nebo každý zvlášť.
+- Písmo se samo přizpůsobí délce textu, s plnou češtinou. Na výběr jsou tři rodiny písem.
+- 50 symbolů (letadlo, vlak, nemocnice, P+R, odklon, vánoční…) a editor pro vlastní.
+- Inverze, dva řádky a ruční dokreslení jednotlivých bodů.
+- Hotové panely jako Přestávka nebo Cvičná jízda.
+
+## Jak dostat panel do hry
+
+1. V PanelMakeru klikni na **Uložit pro BUSE editor**.
+2. Otevři [BUSE editor](https://simt.cz/app/buse/), vyber sadu a panel a dej **Importovat JSON / herní data**.
+3. Vyber uložený soubor a potvrď **Uložit panel**.
 
 ## Instalace
 
-1. Spusť stažený `PanelMaker-Setup.exe`. Instaluje se jen pro tebe, bez práv správce, a vytvoří zástupce na ploše a ve Startu.
-2. Instalačka není podepsaná placeným certifikátem, takže Windows napoprvé může ukázat
+1. Spusť stažený `PanelMaker-Setup.exe`. Nainstaluje se jen pro tebe, bez práv správce, a vytvoří zástupce na ploše a ve Startu.
+2. Instalačka není podepsaná placeným certifikátem, takže Windows může napoprvé ukázat
    **„Systém Windows ochránil váš počítač“**. Klikni na **Další informace** → **Přesto spustit**.
 
 ## Aktualizace
 
-Nic stahovat znovu nemusíš. PanelMaker při každém spuštění zkontroluje, jestli je nová verze,
-sám ji stáhne, nainstaluje a znovu se spustí. Tvoje projekty, knihovna a písma zůstávají.
+Nic stahovat znovu nemusíš. PanelMaker při spuštění zkontroluje novou verzi a sám ji nainstaluje.
+Tvoje projekty, knihovna a písma zůstávají. [Přehled verzí a novinek](https://github.com/Dinobusss/PanelMaker-releases/releases)
+
+## Našel jsi chybu nebo máš nápad?
+
+[Napiš to sem](https://github.com/Dinobusss/PanelMaker-releases/issues/new) (je potřeba účet na GitHubu). V aplikaci je stejný odkaz v nabídce **Soubor → Nahlásit chybu nebo nápad**.
+
+## Soukromí
+
+PanelMaker nic nesleduje a neposílá žádná tvoje data. K internetu se připojuje jen kvůli kontrole a stažení nové verze z GitHubu.
 
 ## Poznámka
 
-PanelMaker je neoficiální fanouškovský nástroj, není produktem SIMT. Je zdarma.
+PanelMaker je neoficiální fanouškovský nástroj, není produktem SIMT.
 Tento repozitář obsahuje jen instalačky, zdrojový kód je soukromý.
