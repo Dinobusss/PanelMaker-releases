@@ -37,11 +37,13 @@ Tvoje projekty, knihovna a písma zůstávají. [Přehled verzí a novinek](http
 
 ## Našel jsi chybu nebo máš nápad?
 
-Napiš **Dinobusssovi** na **Discord** nebo **Instagram**. U chyby přidej, co jsi dělal, snímek obrazovky a verzi aplikace (najdeš ji v nápovědě, F1).
+V aplikaci klikni na **Soubor → Nahlásit chybu nebo nápad**, popiš, co se stalo, a případně přilož snímek obrazovky.
+Napsat můžeš i **Dinobusssovi** na **Discord** nebo **Instagram**.
 
 ## Soukromí
 
-PanelMaker nic nesleduje a neposílá žádná tvoje data. K internetu se připojuje jen kvůli kontrole a stažení nové verze z GitHubu.
+PanelMaker nic nesleduje a sám od sebe neposílá žádná tvoje data. K internetu se připojuje kvůli kontrole a stažení nové verze.
+Když sám odešleš hlášení o chybě, přijde autorovi jen to, co do něj napíšeš a přiložíš, a k tomu verze aplikace a Windows.
 
 ## Poznámka
 
