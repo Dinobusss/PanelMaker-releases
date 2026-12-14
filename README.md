@@ -18,6 +18,20 @@ Editor LED panelů pro **Simt Simulator MHD**. Napíšeš číslo linky a cíl, 
 - Inverze, dva řádky a ruční dokreslení jednotlivých bodů.
 - Hotové panely jako Přestávka nebo Cvičná jízda.
 
+## Ukázky
+
+Panely vytvořené v PanelMakeru:
+
+![Ukázky panelů](ukazky.png)
+
+| Všechny panely najednou | Tmavý režim |
+|:---:|:---:|
+| [![Vyplnění všech panelů](vyplnit.png)](vyplnit.png) | [![Tmavý režim](tmavy-rezim.png)](tmavy-rezim.png) |
+| **Hotové panely** | **Vlastní symboly** |
+| [![Hotové panely](hotove-panely.png)](hotove-panely.png) | [![Editor symbolů](vlastni-symbol.png)](vlastni-symbol.png) |
+
+Obrázek zvětšíš kliknutím.
+
 ## Jak dostat panel do hry
 
 1. V PanelMakeru klikni na **Uložit pro BUSE editor**.
