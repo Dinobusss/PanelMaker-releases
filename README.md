@@ -37,7 +37,7 @@ Tvoje projekty, knihovna a písma zůstávají. [Přehled verzí a novinek](http
 
 ## Našel jsi chybu nebo máš nápad?
 
-[Napiš to sem](https://github.com/Dinobusss/PanelMaker-releases/issues/new) (je potřeba účet na GitHubu). V aplikaci je stejný odkaz v nabídce **Soubor → Nahlásit chybu nebo nápad**.
+Napiš **Dinobusssovi** na **Discord** nebo **Instagram**. U chyby přidej, co jsi dělal, snímek obrazovky a verzi aplikace (najdeš ji v nápovědě, F1).
 
 ## Soukromí
 
